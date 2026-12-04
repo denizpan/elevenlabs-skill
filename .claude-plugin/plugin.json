@@ -1,0 +1,17 @@
+{
+  "name": "elevenlabs-skill",
+  "description": "ElevenLabs usage guide: Eleven v3 prompting with Eleven v4 notes, audio tags, voice settings, Voice Design, voice cloning, Text-to-Dialogue, sound effects, music, API and streaming.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Deniz Arsan"
+  },
+  "repository": "https://github.com/denizpan/elevenlabs-skill",
+  "license": "MIT",
+  "keywords": [
+    "elevenlabs",
+    "tts",
+    "voice",
+    "audio",
+    "claude-code"
+  ]
+}
