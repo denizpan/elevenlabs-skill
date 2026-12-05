@@ -50,6 +50,7 @@ This is an independent guide. It is not affiliated with or endorsed by ElevenLab
 - [translation-bible](https://github.com/denizpan/translation-bible): professional translation and natural writing standards
 - [turkce-dil-uzmanlari](https://github.com/denizpan/turkce-dil-uzmanlari): Turkish and English language experts
 - [denetci-ajani](https://github.com/denizpan/denetci-ajani): an independent auditor agent that checks work before it is called done (in Turkish)
+- [chatgpt-claude-bridge](https://github.com/denizpan/chatgpt-claude-bridge): a local mailbox that lets Claude Code and Codex leave each other messages
 
 ## Licence
 
